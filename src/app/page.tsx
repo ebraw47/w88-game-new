@@ -254,16 +254,16 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-r from-[#100E0C]/80 via-transparent to-[#100E0C]/50" />
         </div>
 
-        <div className="relative z-10 mx-auto max-w-7xl px-4 py-6 md:px-8 md:py-16">
-          <div className="md:flex md:items-start md:justify-between md:space-x-12 lg:space-x-20">
-            <div className="md:w-1/2 space-y-4 md:space-y-6">
-              <div className="space-y-2 md:space-y-4">
-                <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 py-6 md:px-8 md:py-10">
+          <div className="md:flex md:items-center md:justify-between md:gap-10 lg:gap-16">
+            <div className="md:w-1/2 space-y-3 md:space-y-4">
+              <div className="space-y-2 md:space-y-3">
+                <h1 className="font-display text-4xl sm:text-5xl md:text-5xl lg:text-6xl font-bold tracking-tight drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
                   <span className="bg-gradient-to-r from-white via-[#FFF6D6] to-[#FFC933] bg-clip-text text-transparent">
                     W88 Game
                   </span>
                 </h1>
-                <h2 className="text-xl sm:text-2xl md:text-4xl lg:text-5xl font-bold drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
+                <h2 className="text-xl sm:text-2xl md:text-2xl lg:text-3xl font-bold drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
                   <span className="text-[#FFC933]">
                     Download APK for Android
                   </span>{" "}
@@ -273,42 +273,41 @@ export default function Home() {
                 </h2>
               </div>
 
-              <p className="text-sm text-gray-200 leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)] md:hidden">
+              <p className="text-sm text-gray-200 leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)] md:text-base md:max-w-xl">
                 Official Android APK for Pakistan — slots, live casino, sports,
                 JazzCash &amp; EasyPaisa.
               </p>
 
-              <p className="hidden md:block text-lg text-gray-200 leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)]">
+              <p className="text-sm text-gray-300 leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)] md:max-w-xl">
                 <Link href="/" className="text-accent hover:underline">
                   W88 Game
                 </Link>{" "}
-                is a rising Android casino and sports APK in Pakistan with
-                slots, live studio tables, fishing rooms and cricket-friendly
-                markets in one lobby. Fund your wallet with JazzCash or
-                EasyPaisa, claim event bonuses, and withdraw winnings after
-                verified play. This guide covers the official APK path, account
-                setup, payments and safety checks for version 2.1.
+                covers slots, live studio tables, fishing rooms and
+                cricket-friendly markets in one lobby. Fund with JazzCash or
+                EasyPaisa, claim event bonuses, and withdraw after verified play.
+                This guide covers the official APK path, account setup, payments
+                and safety checks for version 2.1.
               </p>
 
-              <div className="flex flex-row gap-2 sm:gap-4 justify-center md:justify-start pt-2">
-                <div className="bg-black/55 backdrop-blur-sm border border-white/10 px-3 py-3 sm:p-6 rounded-xl sm:rounded-2xl text-center flex-1 max-w-[180px]">
-                  <div className="text-white text-lg sm:text-2xl font-bold mb-0.5 sm:mb-1">
+              <div className="flex flex-row gap-2 sm:gap-3 justify-center md:justify-start">
+                <div className="bg-black/55 backdrop-blur-sm border border-white/10 px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl text-center flex-1 max-w-[160px]">
+                  <div className="text-white text-lg sm:text-xl font-bold mb-0.5">
                     1M+
                   </div>
                   <div className="text-gray-300 text-xs sm:text-sm">
                     Downloads
                   </div>
                 </div>
-                <div className="bg-black/55 backdrop-blur-sm border border-white/10 px-3 py-3 sm:p-6 rounded-xl sm:rounded-2xl text-center flex-1 max-w-[180px]">
-                  <div className="text-[#FFC933] text-lg sm:text-2xl font-bold mb-0.5 sm:mb-1">
+                <div className="bg-black/55 backdrop-blur-sm border border-white/10 px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl text-center flex-1 max-w-[160px]">
+                  <div className="text-[#FFC933] text-lg sm:text-xl font-bold mb-0.5">
                     4.2★
                   </div>
                   <div className="text-gray-300 text-xs sm:text-sm">
                     87K+ Ratings
                   </div>
                 </div>
-                <div className="bg-black/55 backdrop-blur-sm border border-white/10 px-3 py-3 sm:p-6 rounded-xl sm:rounded-2xl text-center flex-1 max-w-[180px]">
-                  <div className="text-white text-lg sm:text-2xl font-bold mb-0.5 sm:mb-1">
+                <div className="bg-black/55 backdrop-blur-sm border border-white/10 px-3 py-2.5 sm:px-4 sm:py-3 rounded-xl text-center flex-1 max-w-[160px]">
+                  <div className="text-white text-lg sm:text-xl font-bold mb-0.5">
                     14MB
                   </div>
                   <div className="text-gray-300 text-xs sm:text-sm">App Size</div>
@@ -320,7 +319,7 @@ export default function Home() {
                 devices
               </p>
 
-              <div className="flex w-full justify-center md:w-auto md:justify-start pt-2">
+              <div className="flex w-full justify-center md:w-auto md:justify-start">
                 <DownloadButton />
               </div>
             </div>
