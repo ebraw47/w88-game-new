@@ -27,21 +27,18 @@ export default function Header() {
   return (
     <header className="bg-primary py-3 px-4 md:px-8 sticky top-0 z-30 border-b border-gray-800">
       <div className="container mx-auto flex justify-between items-center">
-        <Link href="/" className="flex items-center gap-2">
+        <Link href="/" className="flex items-center" aria-label="W88 Game home">
           <div className="relative h-11 w-11 overflow-hidden rounded-lg bg-black">
             <Image
-              src="/w88-game-logo.webp"
+              src="/w88game-header-logo.webp"
               alt="W88 Game Logo"
-              width={44}
-              height={44}
+              width={447}
+              height={447}
               className="object-contain h-11 w-11"
               priority={true}
               fetchPriority="high"
             />
           </div>
-          <span className="text-accent text-xl md:text-2xl font-bold">
-            W88 Game
-          </span>
         </Link>
 
         <nav className="hidden md:flex space-x-8">

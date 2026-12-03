@@ -7,6 +7,9 @@ module.exports = {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        display: ['var(--font-display)', 'Space Grotesk', 'sans-serif'],
+      },
       colors: {
         // W88 Game brand palette
         primary: '#100E0C', // deep warm charcoal background

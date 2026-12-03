@@ -38,30 +38,88 @@ footer {
 }
 
 /* Prevent font-related layout shifts */
-* {
+body {
   font-family: inherit;
+}
+
+/* Inline links must be distinguishable without relying on color alone (a11y) */
+main p a,
+main li a,
+main dd a,
+main figcaption a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
 }
 
 .download-btn {
   position: relative;
   overflow: hidden;
-  transition: all 0.3s ease;
+  isolation: isolate;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 201, 51, 0.18),
+    0 10px 28px rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(255, 201, 51, 0.12);
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.download-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    120deg,
+    rgba(255, 201, 51, 0.16) 0%,
+    transparent 42%,
+    rgba(255, 255, 255, 0.06) 100%
+  );
 }
 
 .download-btn:hover {
   transform: translateY(-2px);
+  border-color: rgba(255, 201, 51, 0.9);
+  background-color: rgba(28, 24, 20, 0.98);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 201, 51, 0.28),
+    0 14px 34px rgba(0, 0, 0, 0.4),
+    0 0 24px rgba(255, 201, 51, 0.18);
+}
+
+.download-btn:active {
+  transform: translateY(0) scale(0.985);
 }
 
 .download-btn:hover .download-icon {
-  animation: bounce 0.5s ease infinite;
+  animation: download-nudge 0.55s ease;
 }
 
-@keyframes bounce {
-  0%, 100% {
+@keyframes download-nudge {
+  0%,
+  100% {
     transform: translateY(0);
   }
-  50% {
-    transform: translateY(-2px);
+  40% {
+    transform: translateY(2px);
+  }
+  70% {
+    transform: translateY(-1px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .download-btn,
+  .download-btn:hover .download-icon {
+    transition: none;
+    animation: none;
+  }
+
+  .download-btn:hover {
+    transform: none;
   }
 }
 

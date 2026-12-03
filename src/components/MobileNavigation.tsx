@@ -118,20 +118,32 @@ function MenuButton({ onClick, isOpen }: { onClick: () => void; isOpen?: boolean
   return (
     <button
       onClick={onClick}
-      className="flex items-center text-accent p-1"
+      className="relative flex h-10 w-10 items-center justify-center text-[#FFC933] transition-colors hover:text-white"
       aria-label={isOpen ? 'Close menu' : 'Open menu'}
       aria-expanded={isOpen}
     >
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-        className="w-8 h-8"
-        aria-hidden="true"
-      >
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
-      </svg>
+      <span className="grid grid-cols-2 gap-1" aria-hidden="true">
+        <span
+          className={`h-2 w-2 rounded-[3px] border border-current transition-all duration-300 ${
+            isOpen ? 'translate-x-0.5 translate-y-0.5 rotate-45 bg-current' : 'bg-transparent'
+          }`}
+        />
+        <span
+          className={`h-2 w-2 rounded-[3px] border border-current transition-all duration-300 ${
+            isOpen ? 'translate-x-[-2px] translate-y-0.5 -rotate-45 bg-current' : 'bg-transparent'
+          }`}
+        />
+        <span
+          className={`h-2 w-2 rounded-[3px] border border-current transition-all duration-300 ${
+            isOpen ? 'translate-x-0.5 translate-y-[-2px] -rotate-45 bg-current' : 'bg-transparent'
+          }`}
+        />
+        <span
+          className={`h-2 w-2 rounded-[3px] border border-current transition-all duration-300 ${
+            isOpen ? 'translate-x-[-2px] translate-y-[-2px] rotate-45 bg-current' : 'bg-transparent'
+          }`}
+        />
+      </span>
     </button>
   );
 }
@@ -183,10 +195,15 @@ export default function MobileNavigation() {
         <div className="fixed inset-0 z-50 flex flex-col bg-[#0d0d0d]">
           {/* Header */}
           <div className="flex justify-between items-center px-5 py-4 border-b border-gray-800/80">
-            <Link href="/" className="flex items-center gap-3" onClick={closeMenu}>
+            <Link
+              href="/"
+              className="flex items-center"
+              onClick={closeMenu}
+              aria-label="W88 Game home"
+            >
               <div className="relative w-9 h-9 flex-shrink-0 rounded-lg overflow-hidden">
                 <Image
-                  src="/w88-game-logo.webp"
+                  src="/w88game-header-logo.webp"
                   alt="W88 Game Logo"
                   fill
                   sizes="36px"
@@ -194,7 +211,6 @@ export default function MobileNavigation() {
                   priority
                 />
               </div>
-              <span className="text-white text-lg font-bold tracking-tight">W88 Game</span>
             </Link>
             <button
               onClick={closeMenu}
@@ -264,7 +280,6 @@ export default function MobileNavigation() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={closeMenu}
-              aria-label="Download W88 Game app for Android"
               className="download-btn inline-flex items-center px-8 py-4 text-white font-semibold text-lg rounded-full border-2 border-[#0BA5E9] bg-transparent hover:bg-[#0BA5E9]/10 transition-all group"
             >
               <span>DOWNLOAD NOW</span>

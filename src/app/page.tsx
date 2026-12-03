@@ -14,7 +14,6 @@ import {
   FAQS,
   FEATURES,
   GAME_GROUPS,
-  HERO_COVER,
   HERO_IMAGE,
   HERO_VIDEO,
   HOME_META,
@@ -87,25 +86,33 @@ function DownloadButton({ className = "" }: { className?: string }) {
       href={DOWNLOAD_URL}
       target="_blank"
       rel="noopener noreferrer"
-      className={`relative flex items-center px-8 py-4 text-white font-semibold text-lg rounded-full border-2 border-[#FF8A45] hover:bg-[#FF8A45]/10 transition-all group ${className}`}
+      className={`download-btn group relative inline-flex w-full max-w-md min-h-14 items-center justify-between gap-4 overflow-hidden rounded-xl border border-[#FFC933]/55 bg-[#17140F]/95 px-4 py-3 text-white backdrop-blur-md sm:min-h-16 sm:px-5 md:w-auto md:min-w-[280px] ${className}`}
     >
-      <span>DOWNLOAD NOW</span>
-      <div className="ml-3 bg-[#FF5C2B] rounded-full p-2 group-hover:scale-110 transition-transform">
+      <span className="relative z-10 text-left leading-tight">
+        <span className="block text-[11px] font-medium uppercase tracking-[0.18em] text-[#FFC933]">
+          Official APK
+        </span>
+        <span className="block text-base font-bold tracking-wide sm:text-lg">
+          DOWNLOAD NOW
+        </span>
+      </span>
+      <span className="download-icon relative z-10 inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-[#FFC933] text-[#100E0C] sm:h-12 sm:w-12">
         <svg
-          className="w-5 h-5"
+          className="h-5 w-5 sm:h-6 sm:w-6"
           fill="none"
           stroke="currentColor"
           viewBox="0 0 24 24"
           xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
         >
           <path
             strokeLinecap="round"
             strokeLinejoin="round"
-            strokeWidth="2"
+            strokeWidth="2.4"
             d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
           />
         </svg>
-      </div>
+      </span>
     </a>
   );
 }
@@ -238,35 +245,25 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 
-      <section className="relative overflow-hidden border-b border-[#FFC933]/15 bg-[#07111F]">
-        <Image
-          src={HERO_COVER.src}
-          alt={HERO_COVER.alt}
-          title="W88 Game hero background cover"
-          fill
-          className="object-cover object-[center_35%] blur-[2px] scale-110 sm:object-[center_40%] sm:scale-105"
-          priority
-          fetchPriority="high"
-          quality={95}
-          sizes="100vw"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/40 to-black/20"
-        />
-        <div
-          aria-hidden="true"
-          className="absolute inset-0 bg-gradient-to-t from-[#100E0C] via-[#100E0C]/40 to-black/25"
-        />
+      <section className="relative overflow-hidden border-b border-[#FFC933]/20 bg-[#100E0C]">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <div className="absolute -left-24 -top-28 h-[28rem] w-[28rem] rounded-full bg-[#FFC933]/45 blur-[110px]" />
+          <div className="absolute right-[-6rem] top-10 h-[22rem] w-[22rem] rounded-full bg-white/35 blur-[100px]" />
+          <div className="absolute bottom-[-8rem] left-1/3 h-[24rem] w-[24rem] rounded-full bg-[#FFE28A]/30 blur-[120px]" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#100E0C]/35 via-[#100E0C]/55 to-[#100E0C]" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#100E0C]/80 via-transparent to-[#100E0C]/50" />
+        </div>
 
-        <div className="relative z-10 mx-auto max-w-7xl px-4 py-10 md:px-8 md:py-16">
+        <div className="relative z-10 mx-auto max-w-7xl px-4 py-6 md:px-8 md:py-16">
           <div className="md:flex md:items-start md:justify-between md:space-x-12 lg:space-x-20">
-            <div className="md:w-1/2 space-y-6">
-              <div className="space-y-4">
-                <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
-                  <span className="text-white">W88 Game</span>
+            <div className="md:w-1/2 space-y-4 md:space-y-6">
+              <div className="space-y-2 md:space-y-4">
+                <h1 className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
+                  <span className="bg-gradient-to-r from-white via-[#FFF6D6] to-[#FFC933] bg-clip-text text-transparent">
+                    W88 Game
+                  </span>
                 </h1>
-                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
+                <h2 className="text-xl sm:text-2xl md:text-4xl lg:text-5xl font-bold drop-shadow-[0_2px_12px_rgba(0,0,0,0.8)]">
                   <span className="text-[#FFC933]">
                     Download APK for Android
                   </span>{" "}
@@ -276,7 +273,12 @@ export default function Home() {
                 </h2>
               </div>
 
-              <p className="text-lg text-gray-200 leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)]">
+              <p className="text-sm text-gray-200 leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)] md:hidden">
+                Official Android APK for Pakistan — slots, live casino, sports,
+                JazzCash &amp; EasyPaisa.
+              </p>
+
+              <p className="hidden md:block text-lg text-gray-200 leading-relaxed drop-shadow-[0_1px_8px_rgba(0,0,0,0.7)]">
                 <Link href="/" className="text-accent hover:underline">
                   W88 Game
                 </Link>{" "}
@@ -288,35 +290,43 @@ export default function Home() {
                 setup, payments and safety checks for version 2.1.
               </p>
 
-              <div className="flex justify-center my-8 md:justify-start">
-                <DownloadButton />
-              </div>
-
-              <div className="flex flex-row gap-4 justify-center md:justify-start mt-8 mb-4">
-                <div className="bg-black/55 backdrop-blur-sm border border-white/10 p-6 rounded-2xl text-center flex-1 max-w-[180px]">
-                  <div className="text-white text-2xl font-bold mb-1">1M+</div>
-                  <div className="text-gray-300 text-sm">Downloads</div>
+              <div className="flex flex-row gap-2 sm:gap-4 justify-center md:justify-start pt-2">
+                <div className="bg-black/55 backdrop-blur-sm border border-white/10 px-3 py-3 sm:p-6 rounded-xl sm:rounded-2xl text-center flex-1 max-w-[180px]">
+                  <div className="text-white text-lg sm:text-2xl font-bold mb-0.5 sm:mb-1">
+                    1M+
+                  </div>
+                  <div className="text-gray-300 text-xs sm:text-sm">
+                    Downloads
+                  </div>
                 </div>
-                <div className="bg-black/55 backdrop-blur-sm border border-white/10 p-6 rounded-2xl text-center flex-1 max-w-[180px]">
-                  <div className="text-[#FFC933] text-2xl font-bold mb-1">
+                <div className="bg-black/55 backdrop-blur-sm border border-white/10 px-3 py-3 sm:p-6 rounded-xl sm:rounded-2xl text-center flex-1 max-w-[180px]">
+                  <div className="text-[#FFC933] text-lg sm:text-2xl font-bold mb-0.5 sm:mb-1">
                     4.2★
                   </div>
-                  <div className="text-gray-300 text-sm">87K+ Ratings</div>
+                  <div className="text-gray-300 text-xs sm:text-sm">
+                    87K+ Ratings
+                  </div>
                 </div>
-                <div className="bg-black/55 backdrop-blur-sm border border-white/10 p-6 rounded-2xl text-center flex-1 max-w-[180px]">
-                  <div className="text-white text-2xl font-bold mb-1">14MB</div>
-                  <div className="text-gray-300 text-sm">App Size</div>
+                <div className="bg-black/55 backdrop-blur-sm border border-white/10 px-3 py-3 sm:p-6 rounded-xl sm:rounded-2xl text-center flex-1 max-w-[180px]">
+                  <div className="text-white text-lg sm:text-2xl font-bold mb-0.5 sm:mb-1">
+                    14MB
+                  </div>
+                  <div className="text-gray-300 text-xs sm:text-sm">App Size</div>
                 </div>
               </div>
 
-              <p className="text-gray-300 text-sm text-center md:text-left italic">
+              <p className="text-gray-300 text-xs sm:text-sm text-center md:text-left italic">
                 Free · Android · Casino &amp; Sports · Available for Android
                 devices
               </p>
+
+              <div className="flex w-full justify-center md:w-auto md:justify-start pt-2">
+                <DownloadButton />
+              </div>
             </div>
 
-            <figure className="mt-8 md:mt-0 md:w-1/2 flex flex-col items-center md:items-end">
-              <div className="relative w-[240px] sm:w-[280px] md:w-[300px]">
+            <figure className="mt-0 hidden md:flex md:w-1/2 flex-col items-end">
+              <div className="relative w-[300px]">
                 <div className="relative rounded-[2.4rem] border-[6px] border-[#2A2420] bg-[#090807] p-[5px] shadow-[0_28px_70px_rgba(0,0,0,0.55)] ring-1 ring-[#FFC933]/35">
                   <span
                     aria-hidden="true"
@@ -393,6 +403,47 @@ export default function Home() {
             </table>
           </div>
         </div>
+      </section>
+
+      {/* Phone promo video — placed below fold on mobile */}
+      <section className="py-10 px-4 md:hidden" id="promo-video">
+        <figure className="mx-auto flex w-[240px] flex-col items-center">
+          <div className="relative w-full">
+            <div className="relative rounded-[2.4rem] border-[6px] border-[#2A2420] bg-[#090807] p-[5px] shadow-[0_28px_70px_rgba(0,0,0,0.55)] ring-1 ring-[#FFC933]/35">
+              <span
+                aria-hidden="true"
+                className="absolute -left-[9px] top-28 h-12 w-[4px] rounded-l bg-[#40372F]"
+              />
+              <span
+                aria-hidden="true"
+                className="absolute -right-[9px] top-36 h-16 w-[4px] rounded-r bg-[#40372F]"
+              />
+              <div
+                aria-hidden="true"
+                className="absolute left-1/2 top-[5px] z-10 h-5 w-24 -translate-x-1/2 rounded-b-2xl bg-[#090807]"
+              >
+                <span className="absolute left-1/2 top-1.5 h-1.5 w-8 -translate-x-1/2 rounded-full bg-[#332D28]" />
+              </div>
+              <div className="overflow-hidden rounded-[1.9rem] bg-black aspect-[1080/1920]">
+                <video
+                  className="h-full w-full object-cover"
+                  src={HERO_VIDEO.src}
+                  poster={HERO_VIDEO.poster}
+                  width={HERO_VIDEO.width}
+                  height={HERO_VIDEO.height}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  controls
+                  title={HERO_VIDEO.title}
+                  aria-label={HERO_VIDEO.title}
+                />
+              </div>
+            </div>
+          </div>
+        </figure>
       </section>
 
       <section id="overview" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
@@ -839,6 +890,18 @@ export default function Home() {
                     {method.title}
                   </h3>
                   <p className="text-gray-300">{method.body}</p>
+                  {"officialUrl" in method && method.officialUrl ? (
+                    <p className="mt-4">
+                      <a
+                        href={method.officialUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-accent hover:underline font-semibold"
+                      >
+                        {method.officialLabel}
+                      </a>
+                    </p>
+                  ) : null}
                 </div>
               ))}
             </div>

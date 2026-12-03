@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { imageObjectLicensing } from '@/lib/schemaImageLicensing';
-import { DOWNLOAD_URL } from '@/content/home';
+import { DOWNLOAD_URL, EASYPAISA_URL, JAZZCASH_URL } from '@/content/home';
 import PhoneScreenshot from '@/components/PhoneScreenshot';
 
 export const metadata: Metadata = {
@@ -72,7 +72,7 @@ export default function DepositMoneyPage() {
           <div className="max-w-4xl mx-auto">
             <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12">
               <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                <Link href="/" className="text-accent hover:underline font-semibold">W88 Game</Link> uses a real PKR wallet, so most tables need a funded balance before you join. If you have not installed the app yet, <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">download the official APK</a> first, then open Wallet or Deposit from the home or profile area. Pakistani players usually fund through JazzCash or EasyPaisa because those channels match how people already move money on mobile.
+                <Link href="/" className="text-accent hover:underline font-semibold">W88 Game</Link> uses a real PKR wallet, so most tables need a funded balance before you join. If you have not installed the app yet, <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">download the official APK</a> first, then open Wallet or Deposit from the home or profile area. Pakistani players usually fund through <a href={JAZZCASH_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">JazzCash</a> or <a href={EASYPAISA_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">EasyPaisa</a> because those channels match how people already move money on mobile.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed">
                 Deposits typically show within a few minutes when the payer number matches your wallet details. Check the Promo tab before you recharge—member-day boosts and rebate badges can add extra value to the same top-up. When you are ready to cash out winnings, follow our guide to <Link href="/withdraw-money-from-w88-game" className="text-accent hover:underline font-semibold">withdraw money from W88 Game</Link> using the same bound wallet paths.
@@ -115,7 +115,7 @@ export default function DepositMoneyPage() {
                   <div className="flex-shrink-0 w-12 h-12 bg-[#1C1814] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">3</div>
                   <div className="flex-1">
                     <h3 className="text-2xl font-bold text-white mb-3">Pick JazzCash or EasyPaisa</h3>
-                    <p className="text-gray-300 leading-relaxed">Select the wallet you actually use. Some deposit routes also show scan-with-wallet or online options when standard channels are busy during peak hours.</p>
+                    <p className="text-gray-300 leading-relaxed">Select the wallet you actually use—confirm account details on the official <a href={JAZZCASH_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">JazzCash</a> or <a href={EASYPAISA_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">EasyPaisa</a> sites if you need help setting one up. Some deposit routes also show scan-with-wallet or online options when standard channels are busy during peak hours.</p>
                   </div>
                 </div>
               </li>
@@ -236,7 +236,7 @@ export default function DepositMoneyPage() {
                   Which wallets can I use to fund W88 Game?
                 </h3>
                 <p className="text-gray-300 leading-relaxed">
-                  Most Pakistani accounts see JazzCash and EasyPaisa on the deposit screen. Some builds also list scan or online wallet channels with bonus badges when standard routes are congested.
+                  Most Pakistani accounts see <a href={JAZZCASH_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">JazzCash</a> and <a href={EASYPAISA_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">EasyPaisa</a> on the deposit screen. Some builds also list scan or online wallet channels with bonus badges when standard routes are congested.
                 </p>
               </div>
 

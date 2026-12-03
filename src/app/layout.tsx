@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Poppins } from "next/font/google";
+import { Poppins, Space_Grotesk } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
 
@@ -8,6 +8,14 @@ const poppins = Poppins({
   weight: ["400", "500", "600", "700"],
   display: "swap",
   variable: "--font-poppins",
+  preload: true,
+});
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  display: "swap",
+  variable: "--font-display",
   preload: true,
 });
 import Header from "@/components/Header";
@@ -184,7 +192,7 @@ export default function RootLayout({
           )}
       </head>
       <body
-        className={`${poppins.className} antialiased bg-primary text-white min-h-screen flex flex-col`}
+        className={`${poppins.className} ${spaceGrotesk.variable} antialiased bg-primary text-white min-h-screen flex flex-col`}
         style={{
           backgroundImage:
             "radial-gradient(circle at 10% 20%, rgba(10, 16, 41, 0.4) 0%, rgba(6, 9, 31, 0.01) 90%)",

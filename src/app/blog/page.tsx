@@ -3,9 +3,9 @@ import Link from "next/link";
 import { BLOG_POSTS } from "@/content/blog-posts";
 
 export const metadata: Metadata = {
-  title: "W88 Game Blog: Pakistan Account, Payment & Safety Guides",
+  title: "W88 Game Blog: Pakistan Install, Account, Lobby & Safety Guides",
   description:
-    "Read three original W88 Game guides covering registration and login, bonuses and VIP levels, referral rewards, and safety checks for Pakistan.",
+    "Read original W88 Game guides for Pakistan covering APK install fixes, beginner settings, update changelog, game modes tier list, lag fixes, payments and safety.",
   keywords: [
     "W88 Game blog",
     "W88 Game registration",
@@ -14,6 +14,10 @@ export const metadata: Metadata = {
     "W88 Game withdrawal",
     "W88 Game bonuses",
     "W88 Game safety Pakistan",
+    "W88 Game install",
+    "W88 Game app not installed",
+    "W88 Game lag fix",
+    "W88 Game update",
   ],
   alternates: {
     canonical: "https://w88game.com.pk/blog",
@@ -33,7 +37,7 @@ export const metadata: Metadata = {
     url: "https://w88game.com.pk/blog",
     title: "W88 Game Blog: Original Guides for Pakistan",
     description:
-      "Original account, payment, bonus, and safety guides researched for W88 Game users in Pakistan.",
+      "Original install, beginner, update, lobby, payment, and safety guides researched for W88 Game users in Pakistan.",
     images: [
       {
         url: "https://w88game.com.pk/feature/og-image.webp",
@@ -70,8 +74,9 @@ export default function BlogPage() {
           W88 Game Blog
         </h1>
         <p className="max-w-3xl text-lg leading-8 text-gray-300">
-          Three focused guides answer the questions Pakistani users search most:
-          account setup, promotional rules, referral rewards, and safety.
+          Focused guides answer the questions Pakistani users search most:
+          APK install errors, beginner settings, update changelogs, lobby mode
+          tiers, lag fixes, account setup, payments, bonuses, and safety.
           Every article was written specifically for W88 Game from current search
           intent and product checks.
         </p>

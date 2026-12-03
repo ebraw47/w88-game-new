@@ -30,6 +30,11 @@ const corePages: SitemapPage[] = [
         caption: "Official W88 Game gold logo for Pakistan APK guide",
       },
       {
+        path: "/w88game-header-logo.webp",
+        title: "W88 Game header logo",
+        caption: "W88 gold header mark used in site navigation",
+      },
+      {
         path: "/w88game-hero-cover.webp",
         title: "W88 Game hero cover",
         caption: "Full-bleed W88 Game hero background cover artwork",
@@ -195,6 +200,41 @@ const blogImages: Record<string, SitemapImage[]> = {
       path: "/W88-GAME-PAKISTAN-GUIDEw88-PRDEPL26.webp",
       title: "W88 Game JazzCash and EasyPaisa",
       caption: "W88 Game deposit artwork for JazzCash and EasyPaisa guide",
+    },
+  ],
+  "w88-game-install-app-not-installed-fix": [
+    {
+      path: "/w88-game-guide.webp",
+      title: "W88 Game install and App not installed",
+      caption: "W88 Game brand guide used for APK install troubleshooting",
+    },
+  ],
+  "w88-game-beginners-guide-best-settings": [
+    {
+      path: "/W88-GAME-PAKISTAN-GUIDE.webp",
+      title: "W88 Game beginner guide and best settings",
+      caption: "W88 Game Pakistan guide used for beginner settings article",
+    },
+  ],
+  "w88-game-latest-update-changelog": [
+    {
+      path: "/W88-GAME-PAKISTAN-GUIDEw88-PRDEPL26.webp",
+      title: "W88 Game latest update changelog",
+      caption: "W88 Game promotion artwork for update and new features guide",
+    },
+  ],
+  "w88-game-modes-tier-list": [
+    {
+      path: "/W88-GAME-PAKISTAN-studio.webp",
+      title: "W88 Game modes tier list",
+      caption: "W88 Game live studio artwork for lobby modes tier list",
+    },
+  ],
+  "w88-game-lag-crash-fixes-low-end": [
+    {
+      path: "/W88-GAME-PAKISTAN-GUIDE-chest-frenzy.webp",
+      title: "W88 Game lag and crash fixes",
+      caption: "W88 Game Chest Frenzy artwork for low-end device performance tips",
     },
   ],
 };

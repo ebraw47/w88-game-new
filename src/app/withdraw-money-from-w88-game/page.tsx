@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import { imageObjectLicensing } from '@/lib/schemaImageLicensing';
-import { DOWNLOAD_URL } from '@/content/home';
+import { DOWNLOAD_URL, EASYPAISA_URL, JAZZCASH_URL } from '@/content/home';
 import PhoneScreenshot from '@/components/PhoneScreenshot';
 
 export const metadata: Metadata = {
@@ -72,7 +72,7 @@ export default function WithdrawMoneyPage() {
           <div className="max-w-4xl mx-auto">
             <div className="bg-secondary rounded-2xl shadow-xl p-8 md:p-12">
               <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                <Link href="/" className="text-accent hover:underline font-semibold">W88 Game</Link> keeps winnings inside the same PKR wallet you use for deposits. When your balance reflects table results and qualifying bonuses, you can send funds back to JazzCash, EasyPaisa or a bound bank card depending on what your profile allows. If the app is not on your phone yet, <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">download the official APK</a> and finish registration before your first cash-out.
+                <Link href="/" className="text-accent hover:underline font-semibold">W88 Game</Link> keeps winnings inside the same PKR wallet you use for deposits. When your balance reflects table results and qualifying bonuses, you can send funds back to <a href={JAZZCASH_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">JazzCash</a>, <a href={EASYPAISA_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">EasyPaisa</a> or a bound bank card depending on what your profile allows. If the app is not on your phone yet, <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">download the official APK</a> and finish registration before your first cash-out.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed">
                 First-time withdrawals go smoother when payout details match the mobile number on your account. Many players run a small test cash-out before requesting larger amounts. You need an active balance from gameplay or promotions—see our guide to <Link href="/deposit-money-in-w88-game" className="text-accent hover:underline font-semibold">deposit money in W88 Game</Link> if your wallet is empty.
@@ -115,7 +115,7 @@ export default function WithdrawMoneyPage() {
                   <div className="flex-shrink-0 w-12 h-12 bg-[#1C1814] text-white rounded-full flex items-center justify-center text-xl font-bold mr-6" aria-hidden="true">3</div>
                   <div className="flex-1">
                     <h3 className="text-2xl font-bold text-white mb-3">Bind JazzCash, EasyPaisa or Bank</h3>
-                    <p className="text-gray-300 leading-relaxed">If no payout method is saved, bind JazzCash or EasyPaisa first. Bank card users can link an account under Wallet → Withdrawal → Bank Card with account number, name and email on file.</p>
+                    <p className="text-gray-300 leading-relaxed">If no payout method is saved, bind <a href={JAZZCASH_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">JazzCash</a> or <a href={EASYPAISA_URL} target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">EasyPaisa</a> first. Bank card users can link an account under Wallet → Withdrawal → Bank Card with account number, name and email on file.</p>
                   </div>
                 </div>
               </li>

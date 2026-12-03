@@ -3,6 +3,9 @@ export const DOWNLOAD_URL = "https://w88pk.com?affiliateid=161100";
 export const FACEBOOK_URL =
   "https://www.facebook.com/share/19sQbCJ2rc/?mibextid=wwXIfr";
 
+export const JAZZCASH_URL = "https://www.jazzcash.com.pk/";
+export const EASYPAISA_URL = "https://easypaisa.com.pk/";
+
 export const SITE_URL = "https://w88game.com.pk";
 export const BRAND_NAME = "W88 Game";
 
@@ -175,10 +178,14 @@ export const PAYMENT_METHODS = [
   {
     title: "JazzCash",
     body: "JazzCash is one of the fastest ways to fund W88 Game in Pakistan. Many players already keep a JazzCash balance, so deposits feel familiar. It also works well for withdrawals when your wallet name matches the account. Local wallet support is a major reason W88 Game fits Pakistani users.",
+    officialUrl: JAZZCASH_URL,
+    officialLabel: "Official JazzCash website",
   },
   {
     title: "EasyPaisa",
     body: "EasyPaisa covers users who prefer Telenor’s wallet ecosystem. Deposit screens usually list EasyPaisa beside JazzCash with clear amount options. Matching the payer mobile number carefully reduces failed credits. EasyPaisa keeps W88 Game accessible across different mobile networks.",
+    officialUrl: EASYPAISA_URL,
+    officialLabel: "Official EasyPaisa website",
   },
   {
     title: "Bank / Online Wallet Options",
@@ -347,6 +354,14 @@ export const LOGO_IMAGE = {
   alt: "W88 Game logo",
   width: 1024,
   height: 1024,
+} as const;
+
+/** Header / nav mark */
+export const HEADER_LOGO = {
+  src: "/w88game-header-logo.webp",
+  alt: "W88 Game logo",
+  width: 447,
+  height: 447,
 } as const;
 
 /** Compressed H.264 — New Member Bonus promo, 1080x1920, ~4.2MB */

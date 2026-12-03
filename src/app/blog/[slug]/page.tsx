@@ -43,6 +43,41 @@ const BLOG_IMAGES = {
     width: 850,
     height: 395,
   },
+  "w88-game-install-app-not-installed-fix": {
+    src: "/w88-game-guide.webp",
+    alt: "W88 Game brand guide used for APK install and App not installed fixes",
+    title: "W88 Game install and App not installed guide art",
+    width: 850,
+    height: 395,
+  },
+  "w88-game-beginners-guide-best-settings": {
+    src: "/W88-GAME-PAKISTAN-GUIDE.webp",
+    alt: "W88 Game Pakistan guide artwork for beginner settings",
+    title: "W88 Game beginner guide and best settings art",
+    width: 850,
+    height: 395,
+  },
+  "w88-game-latest-update-changelog": {
+    src: "/W88-GAME-PAKISTAN-GUIDEw88-PRDEPL26.webp",
+    alt: "W88 Game promotion artwork used for latest update changelog",
+    title: "W88 Game latest update changelog art",
+    width: 850,
+    height: 395,
+  },
+  "w88-game-modes-tier-list": {
+    src: "/W88-GAME-PAKISTAN-studio.webp",
+    alt: "W88 Game live studio artwork for game modes tier list",
+    title: "W88 Game modes tier list art",
+    width: 850,
+    height: 395,
+  },
+  "w88-game-lag-crash-fixes-low-end": {
+    src: "/W88-GAME-PAKISTAN-GUIDE-chest-frenzy.webp",
+    alt: "W88 Game Chest Frenzy artwork used for lag and crash fix guide",
+    title: "W88 Game lag and crash fixes art",
+    width: 850,
+    height: 395,
+  },
 } as const;
 
 function renderInternalLinks(
@@ -72,14 +107,28 @@ function renderInternalLinks(
       nodes.push(text.slice(cursor, nextLink.index));
     }
 
+    const isExternal = /^https?:\/\//i.test(nextLink.href);
+
     nodes.push(
-      <Link
-        key={`${nextLink.href}-${nextLink.index}`}
-        href={nextLink.href}
-        className="font-semibold text-accent hover:underline"
-      >
-        {nextLink.phrase}
-      </Link>,
+      isExternal ? (
+        <a
+          key={`${nextLink.href}-${nextLink.index}`}
+          href={nextLink.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold text-accent hover:underline"
+        >
+          {nextLink.phrase}
+        </a>
+      ) : (
+        <Link
+          key={`${nextLink.href}-${nextLink.index}`}
+          href={nextLink.href}
+          className="font-semibold text-accent hover:underline"
+        >
+          {nextLink.phrase}
+        </Link>
+      ),
     );
     usedHrefs.add(nextLink.href);
     cursor = nextLink.index + nextLink.phrase.length;
